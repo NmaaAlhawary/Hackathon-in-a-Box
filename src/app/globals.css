@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top, rgba(79, 70, 229, 0.12), transparent 32%),
+    linear-gradient(180deg, #020617 0%, #030712 100%);
+  color: #e5e7eb;
+  font-family: "IBM Plex Sans Arabic", Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+@layer components {
+  .card {
+    @apply rounded-3xl border border-indigo-900/30 bg-slate-950/70 p-6 shadow-2xl shadow-slate-950/30 backdrop-blur-xl;
+  }
+
+  .label {
+    @apply text-xs font-semibold uppercase tracking-wider text-slate-400;
+  }
+
+  .input {
+    @apply w-full rounded-2xl border border-slate-700 bg-slate-900/80 px-4 py-3 text-sm text-slate-100 outline-none transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/30;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-medium;
+  }
+
+  .btn-primary {
+    @apply rounded-2xl px-4 py-2.5 font-semibold text-white transition;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    box-shadow: 0 10px 24px rgba(79, 70, 229, 0.24);
+  }
+
+  .btn-primary:hover {
+    filter: brightness(1.06);
+  }
+
+  .btn-secondary {
+    @apply rounded-2xl border border-slate-700 bg-slate-900/70 px-4 py-2.5 font-semibold text-slate-200 transition hover:border-slate-500 hover:text-white;
+  }
+
+  .section-title {
+    @apply text-2xl font-extrabold tracking-tight text-white;
+  }
+
+  .section-sub {
+    @apply mt-1 text-sm leading-relaxed text-slate-400;
+  }
+}
